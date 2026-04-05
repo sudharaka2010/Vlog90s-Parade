@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 700" role="img" aria-labelledby="title desc">
+  <title id="title">Retro hero artwork</title>
+  <desc id="desc">Colorful 90s sticker badge and illustrated portrait on a warm orange theme.</desc>
+  <defs>
+    <linearGradient id="stickerFill" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ef7df" />
+      <stop offset="44%" stop-color="#ffe55a" />
+      <stop offset="70%" stop-color="#ff53a8" />
+      <stop offset="100%" stop-color="#7935e6" />
+    </linearGradient>
+    <linearGradient id="ninetyFill" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#fefe75" />
+      <stop offset="45%" stop-color="#6cf29a" />
+      <stop offset="100%" stop-color="#4db7ff" />
+    </linearGradient>
+    <linearGradient id="paradeFill" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff5fa9" />
+      <stop offset="50%" stop-color="#ffd95d" />
+      <stop offset="100%" stop-color="#47efd8" />
+    </linearGradient>
+    <linearGradient id="jacketLeft" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#a9cff2" />
+      <stop offset="100%" stop-color="#6e97c3" />
+    </linearGradient>
+    <linearGradient id="jacketRight" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#96bee2" />
+      <stop offset="100%" stop-color="#5f88b2" />
+    </linearGradient>
+    <linearGradient id="shirtFill" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffefd0" />
+      <stop offset="100%" stop-color="#e5d2aa" />
+    </linearGradient>
+    <linearGradient id="skinFill" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#dd9252" />
+      <stop offset="100%" stop-color="#b96639" />
+    </linearGradient>
+    <radialGradient id="portraitGlow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#ffe49a" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#ffc746" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ffc746" stop-opacity="0" />
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#6b2200" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <g opacity="0.34">
+    <circle cx="180" cy="250" r="150" fill="#ffd55b" />
+    <circle cx="700" cy="210" r="170" fill="url(#portraitGlow)" />
+  </g>
+
+  <g filter="url(#shadow)" transform="translate(38 122) rotate(-8 180 170)">
+    <path
+      d="M118 30c61-30 171-29 232 10c62 39 94 115 78 190c-17 79-76 138-151 170C195 435 88 417 34 355-22 292-18 181 39 106c19-25 46-55 79-76Z"
+      fill="#fff8e5"
+    />
+    <path
+      d="M124 48c57-26 160-25 216 10c57 36 85 104 71 171c-14 70-67 121-136 150C201 411 99 396 49 341 0 286 3 189 55 119c16-21 39-46 69-71Z"
+      fill="url(#stickerFill)"
+      stroke="#26140c"
+      stroke-width="7"
+    />
+
+    <g fill="#26140c" opacity="0.9">
+      <rect x="52" y="118" width="58" height="34" rx="8" />
+      <rect x="300" y="82" width="54" height="26" rx="7" />
+      <rect x="300" y="243" width="46" height="28" rx="7" />
+      <rect x="104" y="299" width="52" height="24" rx="7" />
+    </g>
+
+    <g fill="#fff8e5">
+      <circle cx="84" cy="93" r="12" />
+      <circle cx="329" cy="298" r="10" />
+      <polygon points="292,51 298,64 312,65 301,74 305,88 292,80 280,88 283,74 272,65 286,64" />
+      <polygon points="365,210 371,222 384,224 374,233 377,247 365,240 353,247 356,233 346,224 359,222" />
+    </g>
+
+    <text
+      x="204"
+      y="126"
+      text-anchor="middle"
+      font-family="Arial Black, Impact, sans-serif"
+      font-size="64"
+      fill="#0f4082"
+      stroke="#fff8e5"
+      stroke-width="8"
+      paint-order="stroke"
+    >
+      VLOG
+    </text>
+    <text
+      x="205"
+      y="232"
+      text-anchor="middle"
+      font-family="Arial Black, Impact, sans-serif"
+      font-size="122"
+      fill="url(#ninetyFill)"
+      stroke="#26140c"
+      stroke-width="10"
+      paint-order="stroke"
+    >
+      90s
+    </text>
+    <text
+      x="205"
+      y="316"
+      text-anchor="middle"
+      font-family="Arial Black, Impact, sans-serif"
+      font-size="92"
+      fill="url(#paradeFill)"
+      stroke="#26140c"
+      stroke-width="10"
+      paint-order="stroke"
+    >
+      PARADE
+    </text>
+  </g>
+
+  <g filter="url(#shadow)" transform="translate(488 54)">
+    <circle cx="195" cy="190" r="174" fill="url(#portraitGlow)" />
+
+    <path
+      d="M65 575c18-105 74-164 160-181c104-20 226 44 263 181v50H65Z"
+      fill="#8d5a38"
+      opacity="0.24"
+    />
+
+    <path
+      d="M128 578c22-104 87-171 191-192c112-22 236 52 266 192v62H128Z"
+      fill="url(#jacketRight)"
+      stroke="#26140c"
+      stroke-width="7"
+    />
+    <path
+      d="M18 578c18-111 88-178 196-199c78-16 146 4 204 40l-44 221H18Z"
+      fill="url(#jacketLeft)"
+      stroke="#26140c"
+      stroke-width="7"
+    />
+
+    <path
+      d="M279 292c28 0 50 17 54 46l11 84h-131l12-84c4-29 26-46 54-46Z"
+      fill="url(#skinFill)"
+      stroke="#26140c"
+      stroke-width="6"
+    />
+    <path
+      d="M213 375h150l36 114-51 39-61-80-60 80-52-39Z"
+      fill="url(#shirtFill)"
+      stroke="#26140c"
+      stroke-width="6"
+    />
+    <path
+      d="M213 375l74 73 76-73-25-42H238Z"
+      fill="#d3bf99"
+      opacity="0.78"
+    />
+
+    <path
+      d="M204 145c74-45 171-34 213 23c39 54 31 142-13 208c-38 55-92 86-148 86c-58 0-113-36-147-99c-33-60-34-145 0-185c24-28 52-47 95-33Z"
+      fill="url(#skinFill)"
+      stroke="#26140c"
+      stroke-width="7"
+    />
+
+    <path
+      d="M161 190c10-67 72-126 157-126c78 0 146 42 163 117l-38 17c-19-33-55-59-105-66c-54-7-102 12-143 58l-34 0Z"
+      fill="#1f1316"
+      stroke="#26140c"
+      stroke-width="6"
+    />
+    <path
+      d="M127 214c10-28 40-45 71-46c-11 52-9 98 3 138c18 58 46 95 89 120l-26 13c-82-10-133-94-137-187Z"
+      fill="#1f1316"
+      opacity="0.96"
+    />
+    <path
+      d="M213 334c15 40 34 70 56 86c22 16 54 26 92 27c-17 19-44 31-72 31c-61 0-119-55-130-144Z"
+      fill="#26140c"
+      opacity="0.92"
+    />
+
+    <g fill="#26140c">
+      <ellipse cx="240" cy="265" rx="16" ry="9" />
+      <ellipse cx="350" cy="265" rx="16" ry="9" />
+    </g>
+    <g fill="#fdf6ea">
+      <circle cx="246" cy="264" r="4" />
+      <circle cx="356" cy="264" r="4" />
+    </g>
+    <g stroke="#26140c" stroke-linecap="round">
+      <path d="M220 237c16-10 34-13 55-10" stroke-width="9" />
+      <path d="M320 228c18-4 36-1 55 9" stroke-width="9" />
+      <path d="M300 278c-7 20-13 40-16 61" stroke-width="6" fill="none" />
+      <path d="M248 377c23 13 61 14 84 2" stroke-width="6" fill="none" />
+    </g>
+
+    <path
+      d="M167 411c37 22 81 31 123 31c48 0 91-12 133-42"
+      fill="none"
+      stroke="#26140c"
+      stroke-width="8"
+      stroke-linecap="round"
+    />
+
+    <g fill="#6b421f" stroke="#26140c" stroke-width="6">
+      <path d="M78 512 188 472 198 640 40 640Z" />
+      <path d="M388 460 525 519 545 640 374 640Z" />
+    </g>
+
+    <g fill="#6d4e2c" stroke="#26140c" stroke-width="5">
+      <path d="M197 432 231 410 264 447 212 531 176 502Z" />
+      <path d="M354 415 383 443 406 530 350 548 322 450Z" />
+    </g>
+
+    <g fill="#5e86ac" stroke="#26140c" stroke-width="5">
+      <rect x="91" y="487" width="70" height="72" rx="14" />
+      <rect x="404" y="510" width="74" height="74" rx="14" />
+    </g>
+
+    <g fill="#d2a027" stroke="#26140c" stroke-width="4">
+      <circle cx="145" cy="543" r="8" />
+      <circle cx="441" cy="557" r="8" />
+      <circle cx="319" cy="461" r="10" />
+    </g>
+  </g>
+</svg>
