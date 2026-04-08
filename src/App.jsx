@@ -2,6 +2,10 @@ import { useEffect, useRef } from "react";
 import heroImage from "./assets/backgr.png";
 import logoImage from "./assets/logo90.png";
 import subjectImage from "./assets/sudharak2d.png";
+import footerPortraitImage from "./assets/sudlugh.png";
+import youtubeLogo from "./assets/YouTubeLogo.png";
+import instagramLogo from "./assets/Intagramlogo.png";
+import linkedinLogo from "./assets/LinkedInlogo.png";
 
 const navItems = [
   { label: "Home", href: "#home" },
@@ -21,6 +25,29 @@ const highlights = [
   {
     title: "Vlog Meets Podcast",
     text: "Across the page, the voice now feels more like a casual show where stories, opinions, and personality lead the experience.",
+  },
+];
+
+const footerEmail = "vlog90sparade@gmail.com";
+
+const socialLinks = [
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@sudharakalakshanthilakasiri",
+    platform: "youtube",
+    icon: youtubeLogo,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/sudharaka_lakashan/",
+    platform: "instagram",
+    icon: instagramLogo,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/sudharaka-thilakasiri-229575199/",
+    platform: "linkedin",
+    icon: linkedinLogo,
   },
 ];
 
@@ -224,15 +251,53 @@ function App() {
         </div>
       </section>
 
-      <section className="contact-panel" id="contact">
-        <div>
-          <p className="contact-label">Next step</p>
-          <h2>Ready to turn Vlog 90s Parade into a full retro show website?</h2>
+      <footer className="site-footer" id="contact">
+        <div className="footer-stage">
+          <div className="footer-strip">
+            <div className="footer-left">
+              <img
+                className="footer-mark"
+                src={logoImage}
+                alt="Vlog 90s Parade logo"
+              />
+
+              <div className="footer-copy">
+                <p className="footer-title">Vlog90s-Parade</p>
+                <a className="footer-email" href={`mailto:${footerEmail}`}>
+                  {footerEmail}
+                </a>
+
+                <div className="footer-socials" aria-label="Social links">
+                  {socialLinks.map((link) => (
+                    <a
+                      key={link.label}
+                      className={`footer-social footer-social-${link.platform}`}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={link.label}
+                    >
+                      <img
+                        className="footer-social-icon"
+                        src={link.icon}
+                        alt=""
+                      />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="footer-portrait-shell" aria-hidden="true">
+            <img
+              className="footer-portrait"
+              src={footerPortraitImage}
+              alt=""
+            />
+          </div>
         </div>
-        <a className="contact-action" href="#home">
-          Back to top
-        </a>
-      </section>
+      </footer>
     </div>
   );
 }
